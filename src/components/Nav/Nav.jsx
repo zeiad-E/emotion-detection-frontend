@@ -151,6 +151,19 @@ const Nav = () => {
             </Link>
           </motion.div>
           
+<motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.35 }}
+          >
+            <Link 
+              to="/docs" 
+              className={`${styles.link} ${location.pathname === '/docs' ? styles.activeLink : ''}`}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Docs
+            </Link>
+          </motion.div>          
           {location.pathname === '/' && (
             <>
               {['features', 'emotion', 'interactions', 'revolution', 'demo'].map((item, index) => (

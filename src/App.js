@@ -7,6 +7,7 @@ import Nav from './components/Nav/Nav';
 const Home = lazy(() => import('./components/Home/Home'));
 const Story = lazy(() => import('./components/Story/Story'));
 const Demo = lazy(() => import('./components/Demo/Demo'));
+const Docs = lazy(() => import('./components/Docs/Docs'));
 
 // Loading component for suspense fallback
 const Loading = () => (
@@ -30,6 +31,8 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/story" element={<Story />} />
           <Route path="/demo" element={<Demo />} />
+          <Route path="/docs" element={<Docs />} />
+          
           {/* Add more routes here as needed */}
         </Routes>
       </Suspense>
