@@ -66,7 +66,7 @@ const Story = () => {
         <motion.div style={{ y: yBg }} className={styles.heroBgGlow1}></motion.div>
         <div className={styles.heroContent}>
           <h1 className={styles.heroTitle}>
-            The Journey Behind <span className={styles.textGradient}>EchoMind</span>
+            The Journey Behind <span className={styles.textGradient}>EmoQuira</span>
           </h1>
           <p className={styles.heroSubtitle}>
             From a simple idea to 90% accuracy. Welcome to the story of building an AI that decodes emotions from voice in real-time. Highs, lows, and breakthroughs.
@@ -144,7 +144,7 @@ const Story = () => {
         <div className={styles.conclusionContent}>
           <h2 className={styles.conclusionTitle}>Lessons Learned & Future Horizons</h2>
           <p className={styles.conclusionText}>
-            This journey wasn't linear – it was filled with late nights and "aha" moments. We learned that data quality trumps quantity and persistence pays off. EchoMind isn't just a project; it's a foundation for empathetic AI. Next? Integrating with LLMs for dynamic responses.
+            This journey wasn't linear – it was filled with late nights and "aha" moments. We learned that data quality trumps quantity and persistence pays off. EmoQuira isn't just a project; it's a foundation for empathetic AI. Next? Integrating with LLMs for dynamic responses.
           </p>
           <div className={styles.ctaBox}>
             <p>Thanks for joining our story. Ready to experience it?</p>

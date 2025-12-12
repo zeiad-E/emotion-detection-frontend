@@ -32,7 +32,7 @@ const Docs = () => {
       {/* --- Sidebar Navigation --- */}
       <nav className={styles.sidebar}>
         <div className={styles.sidebarHeader}>
-          <span className={styles.brand}>EchoMind <span className={styles.tag}>DOCS</span></span>
+          <span className={styles.brand}>EmoQuira <span className={styles.tag}>DOCS</span></span>
         </div>
         <ul className={styles.navList}>
           <li onClick={() => scrollTo('overview')} className={activeLink === 'overview' ? styles.active : ''}>Overview</li>

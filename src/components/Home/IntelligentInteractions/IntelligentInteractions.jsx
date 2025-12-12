@@ -24,8 +24,8 @@ const IntelligentInteractions = () => {
           <div className={styles.gridItem}>
              {/* Placeholder for the dark UI card shown in the left of the image */}
             <img 
-              src="https://images.unsplash.com/photo-1614064641938-3bcee5297129?q=80&w=800&auto=format&fit=crop" 
-              alt="Real-time Analysis Dashboard" 
+              src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop" 
+              alt="Voice Analysis Dashboard" 
               className={styles.image}
             />
           </div>
@@ -34,8 +34,8 @@ const IntelligentInteractions = () => {
           <div className={styles.gridItem}>
              {/* Placeholder for the abstract 3D loop shape */}
             <img 
-              src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" 
-              alt="AI Processing Core" 
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop" 
+              alt="Speech Pattern Visualization" 
               className={styles.image}
             />
           </div>
@@ -44,8 +44,8 @@ const IntelligentInteractions = () => {
           <div className={styles.gridItem}>
              {/* Placeholder for the man with phone/hologram */}
             <img 
-              src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop" 
-              alt="User Experience" 
+              src="https://images.unsplash.com/photo-1521791055366-0d553872125f?q=80&w=1000&auto=format&fit=crop" 
+              alt="Voice Technology in Use" 
               className={styles.image}
             />
           </div>

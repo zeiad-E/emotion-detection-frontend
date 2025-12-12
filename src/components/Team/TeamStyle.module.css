@@ -1,0 +1,204 @@
+.container {
+    min-height: 100vh;
+    background-color: #0B0E14;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    padding: 6rem 2rem;
+    overflow-x: hidden;
+}
+
+/* --- Hero --- */
+.hero {
+    text-align: center;
+    margin-bottom: 6rem; /* Increased spacing */
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+    filter: blur(80px);
+    z-index: 0;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 10;
+}
+
+.brandName {
+    background: linear-gradient(to right, #3b82f6, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+    position: relative;
+    z-index: 10;
+}
+
+/* --- Grid --- */
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem; /* Increased gap for larger cards */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* --- Card Styles --- */
+.card {
+    background: rgba(22, 27, 38, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 3rem 2rem; /* Increased padding */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center everything */
+    text-align: center;  /* Center text */
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Unique Glows */
+.glowBlue:hover { box-shadow: 0 10px 40px rgba(59, 130, 246, 0.15); border-color: rgba(59, 130, 246, 0.3); }
+.glowPurple:hover { box-shadow: 0 10px 40px rgba(139, 92, 246, 0.15); border-color: rgba(139, 92, 246, 0.3); }
+.glowCyan:hover { box-shadow: 0 10px 40px rgba(6, 182, 212, 0.15); border-color: rgba(6, 182, 212, 0.3); }
+.glowGreen:hover { box-shadow: 0 10px 40px rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.3); }
+
+/* --- Card Header & Avatar --- */
+.cardHeader {
+    display: flex;
+    flex-direction: column; /* Stacked vertical layout */
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 180px;  /* INCREASED SIZE (was 80px) */
+    height: 180px; /* INCREASED SIZE (was 80px) */
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.identity {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    color: #fff;
+}
+
+.roleTag {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #818cf8;
+}
+
+/* --- Skills Badges --- */
+.skillsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center badges */
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+}
+
+.skillBadge {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    color: #cbd5e1;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.skillBadge:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Bio & Socials --- */
+.bio {
+    color: #94a3b8;
+    line-height: 1.7;
+    font-size: 1rem;
+    flex-grow: 1;
+    margin-bottom: 2.5rem;
+}
+
+.socials {
+    display: flex;
+    gap: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1.5rem;
+    width: 100%;
+    justify-content: center;
+}
+
+.socialLink {
+    color: #64748b;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.socialLink:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 6rem;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .title { font-size: 2.5rem; }
+    .gridContainer { grid-template-columns: 1fr; }
+    .card { padding: 2rem; }
+}

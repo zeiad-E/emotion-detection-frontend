@@ -151,7 +151,7 @@ const Nav = () => {
             </Link>
           </motion.div>
           
-<motion.div
+          <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35 }}
@@ -163,24 +163,21 @@ const Nav = () => {
             >
               Docs
             </Link>
-          </motion.div>          
-          {location.pathname === '/' && (
-            <>
-              {['features', 'emotion', 'interactions', 'revolution', 'demo'].map((item, index) => (
-                <motion.a 
-                  key={item}
-                  href={`#${item}`} 
-                  className={styles.link}
-                  initial={{ opacity: 0, y: -10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3 + (index * 0.05) }}
-                  onClick={() => window.innerWidth < 768 && setIsMenuOpen(false)}
-                >
-                  {item.charAt(0).toUpperCase() + item.slice(1)}
-                </motion.a>
-              ))}
-            </>
-          )}
+          </motion.div> 
+
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.35 }}
+          >
+            <Link 
+              to="/team" 
+              className={`${styles.link} ${location.pathname === '/team' ? styles.activeLink : ''}`}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Our Team
+            </Link>
+          </motion.div>
         </div>
 
         {location.pathname === '/' ? (

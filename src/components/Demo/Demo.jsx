@@ -181,7 +181,7 @@ export default function Demo() {
       <section className={styles.heroSection}>
         <div className={styles.heroContent}>
           <div className={styles.badge}>Live Demo</div>
-          <h1 className={styles.heroTitle}>Test <span className={styles.textGradient}>EchoMind</span> Live</h1>
+          <h1 className={styles.heroTitle}>Test <span className={styles.textGradient}>EmoQuira</span> Live</h1>
           <p className={styles.heroSubtitle}>
             Record your voice, upload a file, or select a sample. 
             Experience our 90% accurate Hubert + LoRA model in real-time.
