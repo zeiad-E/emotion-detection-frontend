@@ -1,0 +1,345 @@
+.pageContainer {
+    background-color: #0B0E14; /* Deep Brand Dark */
+    color: white;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 4rem;
+}
+
+/* --- HERO --- */
+.heroSection {
+    text-align: center;
+    padding: 6rem 1rem 3rem;
+    background: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15) 0%, transparent 60%);
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background: rgba(139, 92, 246, 0.2);
+    border: 1px solid rgba(139, 92, 246, 0.4);
+    color: #c4b5fd;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.heroTitle {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+}
+
+.textGradient {
+    background: linear-gradient(to right, #3B82F6, #8B5CF6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.heroSubtitle {
+    color: #9CA3AF;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* --- LAYOUT --- */
+.demoContainer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.glassCard {
+    background: rgba(22, 27, 38, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* --- TABS --- */
+.tabs {
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tab {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 1.2rem;
+    color: #9CA3AF;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s;
+    font-family: inherit;
+    border-bottom: 2px solid transparent;
+}
+
+.tab:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.activeTab {
+    color: #60a5fa; /* Blue-400 */
+    border-bottom: 2px solid #60a5fa;
+    background: rgba(59, 130, 246, 0.05);
+}
+
+/* --- CONTENT --- */
+.cardBody {
+    padding: 2.5rem;
+}
+
+.instruction {
+    text-align: center;
+    color: #9CA3AF;
+    margin-bottom: 1.5rem;
+}
+
+.recorderWrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Override helper for AudioRecorder if needed */
+.recorderWrapper img {
+    filter: invert(1) !important; /* Invert black icons to white if needed */
+}
+
+.dropZone {
+    border: 2px dashed rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 3rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.dropZone:hover {
+    border-color: #60a5fa;
+    background: rgba(59, 130, 246, 0.05);
+}
+
+.uploadIcon {
+    color: #60a5fa;
+    margin-bottom: 0.5rem;
+}
+
+.dropText {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.dropSubtext {
+    font-size: 0.9rem;
+    color: #6B7280;
+}
+
+.previewBox {
+    margin-top: 1.5rem;
+    background: rgba(0,0,0,0.3);
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.fileName {
+    font-size: 0.9rem;
+    color: #D1D5DB;
+    margin-bottom: 0.5rem;
+}
+
+.audioPlayer {
+    width: 100%;
+    height: 35px;
+}
+
+/* --- BATCH --- */
+.batchActions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.uploadBtnSmall {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.uploadBtnSmall:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.iconBtn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.chipGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+}
+
+.chip {
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #93c5fd;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+}
+
+.chip:hover {
+    background: rgba(59, 130, 246, 0.3);
+    transform: translateY(-1px);
+}
+
+.emptyText {
+    color: #4B5563;
+    font-style: italic;
+}
+
+/* --- ACTIONS --- */
+.analyzeBtn {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+    transition: all 0.3s;
+}
+
+.analyzeBtn:hover:not(:disabled) {
+    box-shadow: 0 8px 30px rgba(59, 130, 246, 0.6);
+    transform: translateY(-2px);
+}
+
+.analyzeBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.errorAlert {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #fca5a5;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.loaderContainer {
+    margin-top: 2rem;
+    text-align: center;
+    color: #60a5fa;
+    font-size: 0.9rem;
+}
+
+.spinner {
+    width: 30px;
+    height: 30px;
+    border: 3px solid rgba(96, 165, 250, 0.3);
+    border-top-color: #60a5fa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* --- RESULTS --- */
+.resultCard {
+    padding: 3rem;
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.resultHeader {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.resultLabel {
+    display: block;
+    font-size: 0.9rem;
+    color: #9CA3AF;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.topEmotion {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: white;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.confidence {
+    font-size: 1.5rem;
+    color: #60a5fa;
+    font-weight: 400;
+    margin-left: 0.5rem;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .heroTitle { font-size: 2.2rem; }
+    .cardBody { padding: 1.5rem; }
+    .topEmotion { font-size: 2.5rem; }
+}

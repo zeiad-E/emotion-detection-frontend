@@ -1,0 +1,136 @@
+.headerSection {
+  background-color: #0B0E14; /* Deep dark background */
+  min-height: 90vh; /* Takes up most of the screen height */
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  padding-top: 2rem;
+}
+
+.container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* --- Left Side Content --- */
+.contentWrapper {
+  flex: 1;
+  z-index: 10;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #9CA3AF; /* Gray-400 */
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  font-weight: 400;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btnPrimary {
+  /* Gradient Purple/Blue */
+  background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #4B5563;
+}
+
+.btnSecondary:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Right Side Image --- */
+.imageWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.heroImage {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  /* Adjust this to match the side profile look */
+  transform: scale(1.1); 
+  z-index: 2;
+  mix-blend-mode: lighten; /* Helps blend black parts of image with bg */
+}
+
+/* Blue glow behind the head */
+.glowEffect {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  background: rgba(59, 130, 246, 0.2); /* Blue tint */
+  filter: blur(80px);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .title {
+    font-size: 3.5rem;
+  }
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 4rem;
+  }
+  .contentWrapper {
+    margin-bottom: 3rem;
+  }
+  .buttonGroup {
+    justify-content: center;
+  }
+  .imageWrapper {
+    justify-content: center;
+  }
+}

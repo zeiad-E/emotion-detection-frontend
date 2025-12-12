@@ -1,0 +1,127 @@
+.container {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* --- White Intro Banner --- */
+.introBanner {
+  background-color: #ffffff;
+  padding: 5rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bannerContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.bannerTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.bannerSubtitle {
+  font-size: 1rem;
+  color: #6B7280; /* Gray-500 */
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* --- Dark Features Grid --- */
+.featuresGridSection {
+  background-color: #0B0E14; /* Matches Dark Theme */
+  color: white;
+  padding: 6rem 2rem;
+}
+
+.gridContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  text-align: center;
+}
+
+/* --- Card Styling --- */
+.featureCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Icons Construction */
+.iconWrapper {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  padding: 2px; /* This creates the gradient border effect */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+/* Specific Gradient Colors */
+.gradientBlue {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+}
+.gradientPurple {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+}
+.gradientCyan {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+}
+
+.iconInner {
+  width: 100%;
+  height: 100%;
+  background-color: #161b26; /* Dark inner circle */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional: Subtle glow inside the icon */
+.iconInner::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.cardText {
+  color: #9CA3AF; /* Gray-400 */
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .gridContainer {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  
+  .bannerTitle {
+    font-size: 2rem;
+  }
+}

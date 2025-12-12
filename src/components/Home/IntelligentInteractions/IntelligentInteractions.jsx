@@ -1,0 +1,60 @@
+import React from 'react';
+import styles from './IntelligentInteractionsStyle.module.css';
+
+const IntelligentInteractions = () => {
+  return (
+    <section className={styles.sectionContainer}>
+      <div className={styles.contentWrapper}>
+        
+        {/* Header Text */}
+        <div className={styles.header}>
+          <h2 className={styles.title}>
+            Powering Intelligent <br />
+            Interactions
+          </h2>
+          <p className={styles.subtitle}>
+            Our cutting-edge Speech Emotion Recognition technology leverages deep learning and natural language processing to accurately detect a wide range of emotions in real-time.
+          </p>
+        </div>
+
+        {/* 3-Column Image Grid */}
+        <div className={styles.gridContainer}>
+          
+          {/* Item 1: UI Widget/Dashboard */}
+          <div className={styles.gridItem}>
+             {/* Placeholder for the dark UI card shown in the left of the image */}
+            <img 
+              src="https://images.unsplash.com/photo-1614064641938-3bcee5297129?q=80&w=800&auto=format&fit=crop" 
+              alt="Real-time Analysis Dashboard" 
+              className={styles.image}
+            />
+          </div>
+
+          {/* Item 2: Abstract 3D Shape */}
+          <div className={styles.gridItem}>
+             {/* Placeholder for the abstract 3D loop shape */}
+            <img 
+              src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" 
+              alt="AI Processing Core" 
+              className={styles.image}
+            />
+          </div>
+
+          {/* Item 3: User Interaction */}
+          <div className={styles.gridItem}>
+             {/* Placeholder for the man with phone/hologram */}
+            <img 
+              src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop" 
+              alt="User Experience" 
+              className={styles.image}
+            />
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+};
+
+export default IntelligentInteractions;

@@ -1,0 +1,40 @@
+import { CssBaseline, Container, Box, CircularProgress } from '@mui/material';
+import { lazy, Suspense } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Nav from './components/Nav/Nav';
+
+// Lazy load main page components
+const Home = lazy(() => import('./components/Home/Home'));
+const Story = lazy(() => import('./components/Story/Story'));
+const Demo = lazy(() => import('./components/Demo/Demo'));
+
+// Loading component for suspense fallback
+const Loading = () => (
+  <Box 
+    display="flex" 
+    justifyContent="center" 
+    alignItems="center" 
+    minHeight="100vh"
+  >
+    <CircularProgress />
+  </Box>
+);
+
+function App() {
+  return (
+    <Router>
+      <CssBaseline />
+      <Nav />
+      <Suspense fallback={<Loading />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/story" element={<Story />} />
+          <Route path="/demo" element={<Demo />} />
+          {/* Add more routes here as needed */}
+        </Routes>
+      </Suspense>
+    </Router>
+  );
+}
+
+export default App;
